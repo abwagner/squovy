@@ -1,0 +1,91 @@
+name: Tentacle
+options:
+  bundleIdPrefix: tech.swagner
+  deploymentTarget:
+    iOS: '17.0'
+configs:
+  Debug: debug
+  Release: release
+  CarPlay: debug
+  CarPlayRelease: release
+  Dev: debug
+  DevRelease: release
+settings:
+  base:
+    SWIFT_VERSION: '5.0'
+    TARGETED_DEVICE_FAMILY: '1'
+    GENERATE_INFOPLIST_FILE: NO
+    APP_DISPLAY_NAME: Squovy
+  configs:
+    CarPlay:
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: '$(inherited) CARPLAY'
+      CODE_SIGN_ENTITLEMENTS: Configuration/CarPlay.entitlements
+    CarPlayRelease:
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: '$(inherited) CARPLAY'
+      CODE_SIGN_ENTITLEMENTS: Configuration/CarPlay.entitlements
+    Dev:
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: '$(inherited) DEBUG CARPLAY'
+      CODE_SIGN_ENTITLEMENTS: Configuration/CarPlay.entitlements
+    DevRelease:
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: '$(inherited) CARPLAY'
+      CODE_SIGN_ENTITLEMENTS: Configuration/CarPlay.entitlements
+targets:
+  Tentacle:
+    type: application
+    platform: iOS
+    sources: [Tentacle, Shared]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: tech.swagner.tentacle
+        TARGETED_DEVICE_FAMILY: '1'
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_FILE: Configuration/Info.plist
+        MARKETING_VERSION: '1.0'
+        CURRENT_PROJECT_VERSION: '12'
+        SUPPORTS_MACCATALYST: NO
+      configs:
+        Dev:
+          PRODUCT_BUNDLE_IDENTIFIER: tech.swagner.tentacle.dev
+          APP_DISPLAY_NAME: Squovy Dev
+        DevRelease:
+          PRODUCT_BUNDLE_IDENTIFIER: tech.swagner.tentacle.dev
+          APP_DISPLAY_NAME: Squovy Dev
+  TentacleTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [TentacleTests]
+    dependencies:
+      - target: Tentacle
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  Tentacle:
+    build:
+      targets:
+        Tentacle: all
+    test:
+      targets: [TentacleTests]
+  Tentacle-CarPlay:
+    build:
+      targets:
+        Tentacle: all
+    run:
+      config: CarPlay
+    archive:
+      config: CarPlayRelease
+    profile:
+      config: CarPlayRelease
+  Tentacle-Dev:
+    build:
+      targets:
+        Tentacle: all
+    run:
+      config: Dev
+    test:
+      config: Dev
+      targets: [TentacleTests]
+    archive:
+      config: DevRelease
+    profile:
+      config: DevRelease

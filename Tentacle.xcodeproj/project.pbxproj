@@ -1,0 +1,1062 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		005EDE1CB23A030BF7DC190C /* PlaybackOrder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C581575C89D96BDEF32EE34 /* PlaybackOrder.swift */; };
+		02360442874BF09AFA212B75 /* PlaylistTrackSortTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4779B3120A7E6571E57FD08D /* PlaylistTrackSortTests.swift */; };
+		0664550A9C7A52227D32E198 /* PrivacyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4A68CEEC2BCF8FEDFAE9B70 /* PrivacyView.swift */; };
+		0827A83231A4917750E5CA85 /* PlaylistTrackSort.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A567925EC8FF89F9144C063 /* PlaylistTrackSort.swift */; };
+		0F3270A3208D27FF11623E1C /* CombinedLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97D713394E2407EAB3F3022A /* CombinedLibrary.swift */; };
+		135E8E5E2B006017C5105F2A /* VolumeNormalizationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD92E9DD4553EC144333E03 /* VolumeNormalizationTests.swift */; };
+		1366251979C97059FB8D6BC0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7955DE23A36E96D2BBE2CDCF /* Assets.xcassets */; };
+		1C96A540B76667902A191F5D /* CarPlayMixControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9669E33198E008E13253E5B0 /* CarPlayMixControls.swift */; };
+		1DC5D50C874DF9A84940A039 /* PlaylistShortcutsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 776BBD01C61A004BE0F90CBA /* PlaylistShortcutsTests.swift */; };
+		23BCE9F105549696A944E783 /* CarPlaySceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1786C44CBB8D3F2EEB1667A /* CarPlaySceneDelegate.swift */; };
+		2C42DFDD65068C020BD57377 /* BugReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 481F294C582030845D2603B3 /* BugReportView.swift */; };
+		2C5AD11FA32B625711CA254D /* QuickConnectTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A9D69EB5BB8D58AEC22A9DB /* QuickConnectTests.swift */; };
+		366556BD862229F164D80419 /* MusicPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB4AB37F4DF5FD6944B6D8D8 /* MusicPlayer.swift */; };
+		3D48351F0E5E9DD7721CC8D9 /* PlaybackOrderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FC12E5060B202ADFF9FEE87 /* PlaybackOrderTests.swift */; };
+		42D205D47A7CB95948616CA8 /* DownloadStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C86B88FD6494AAC12209C1CD /* DownloadStore.swift */; };
+		45A5838314B636963FBD088C /* KeyboardViewportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA4EB0022F150ECB48308171 /* KeyboardViewportTests.swift */; };
+		4D56977536E7317A883E5519 /* CarPlayArtworkStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F3B9AD403221062D31EFCC9 /* CarPlayArtworkStore.swift */; };
+		53572F923AEC3A708A2E676E /* KeyboardSafeScrolling.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF635F41EE92E003CF48298C /* KeyboardSafeScrolling.swift */; };
+		583DD0F41AC8D0452B9D5654 /* CarPlayLoadingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF1662599D69618F184B08CC /* CarPlayLoadingTests.swift */; };
+		5927858DA3A075069D778346 /* BackgroundDownloadTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C065D905473A88189CB9E5DA /* BackgroundDownloadTests.swift */; };
+		5C68E5443A2CF8C17E431064 /* OfflineCollectionControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E678021E81D030965E18616 /* OfflineCollectionControls.swift */; };
+		5D7DB7B202572DFA89AD77AF /* QuickConnectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7EC2B2AB08B33015B82A15B /* QuickConnectView.swift */; };
+		6097B027D191B2B50386C1E7 /* DownloadProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7437D5A6A7C72C57B5A48B8D /* DownloadProgressView.swift */; };
+		6287883439EE3F66F4156017 /* BugReportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7111B2A50CF0A85AFC0FD0EE /* BugReportTests.swift */; };
+		63A0FA8138989C1B5EAE9C85 /* OfflineBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56142EEA4E0C894172E779A0 /* OfflineBanner.swift */; };
+		65A5C56FC753F793D7193B95 /* SyncRegressionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 209BA0BB087CBDBEC9C1A62D /* SyncRegressionTests.swift */; };
+		6915C65CBCA8C5F4C563FB9A /* InstantMix.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2688528BD5192C28BC2802B /* InstantMix.swift */; };
+		69BB33FF5FAB2AB396D0DE0A /* RetiredWatchCleanup.swift in Sources */ = {isa = PBXBuildFile; fileRef = A55C500926817B658954A51B /* RetiredWatchCleanup.swift */; };
+		7A2A3DEE17CF54572F7F4A42 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB6D86A6E96B596A853C7856 /* Models.swift */; };
+		7CC23670B56A11BF8F512B5B /* AudioOutputPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3FF9DF3F504163E3960024D /* AudioOutputPicker.swift */; };
+		7CDBA21D9D028D81E2C05727 /* PlaylistPlaybackPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA65219EFF40B157B8ADDCD0 /* PlaylistPlaybackPreferences.swift */; };
+		81D644CC7AB86C82E6BD855D /* DownloadStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F63CF5D9A888E03A16C79BBD /* DownloadStoreTests.swift */; };
+		84EA1C1FD420A316D474EB45 /* LibrarySortTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13DAA9BDF5266587F22E0C0E /* LibrarySortTests.swift */; };
+		8987BBBD91715E0D9C8D8715 /* ChildFriendlyPolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0A3255C247C34441FE9CB1F /* ChildFriendlyPolicyTests.swift */; };
+		92DB30BAC2C309088F6BAE70 /* AutomaticDownloadSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29274EABF68F78D6E3422BF5 /* AutomaticDownloadSync.swift */; };
+		98C53599A7A8655E8BE85B73 /* JellyfinClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D475A2BB47D55168C43806D /* JellyfinClient.swift */; };
+		98F3813595ACFB541A863EE7 /* CarPlayArtworkTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54B084450A0BDB166DE50602 /* CarPlayArtworkTests.swift */; };
+		A126A3191AF32A9C528403CD /* CarPlayMixControlsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 754262B1A91A6ED1176988DB /* CarPlayMixControlsTests.swift */; };
+		A4338605129700D7714E06BC /* ConnectionStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE1947C1FFD214DB75B71421 /* ConnectionStatus.swift */; };
+		A624D90553F8DCDD1D10702F /* VolumeNormalization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06849904700D8803476FE6C0 /* VolumeNormalization.swift */; };
+		A6C37A7E4753876C445A776A /* AutomaticDownloadSyncTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B81817867E26CAC016D94BD /* AutomaticDownloadSyncTests.swift */; };
+		A8D2657B07CCF141091AB828 /* TentacleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C678FA24186488C70500DB9 /* TentacleApp.swift */; };
+		AA2AA11AEA92932CF88A1B43 /* ArtistIdentityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1067097A965C616419357885 /* ArtistIdentityTests.swift */; };
+		ABA0E477CD6F05A7E73121C8 /* PlaylistPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05D68675BAFB618163A21504 /* PlaylistPicker.swift */; };
+		B46A36530FC43D258466046A /* PlaylistShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C5A8D728F1007B38ACE575 /* PlaylistShortcuts.swift */; };
+		B59435C91264183B59ADA77C /* InstantMixTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 692775B4B2CA9C228DA00909 /* InstantMixTests.swift */; };
+		BEA27B03B79C1E8F6C195317 /* LegacyDownloadRetirementTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F87A60D95AE1DE5AA235EE9 /* LegacyDownloadRetirementTests.swift */; };
+		C9298C56D9701503E8611F34 /* JellyfinClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A19C4656FA93648D755749A6 /* JellyfinClientTests.swift */; };
+		D3529D2846F5F83EF13F4237 /* OfflinePlaybackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DA750A22C9F2A6B65372A63 /* OfflinePlaybackTests.swift */; };
+		D6D6EFC49712ED4792C02E98 /* ChildFriendlyPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA31D7B94A049CA3F5E8E047 /* ChildFriendlyPolicy.swift */; };
+		DEB0C3807CDA66215585CACE /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C045B02653E9BE609843DEC8 /* PrivacyInfo.xcprivacy */; };
+		E45F13A8D07D37CF4075F357 /* StartupPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0E78FF307773D22F7BA3821 /* StartupPage.swift */; };
+		E50C675300CCC7AFDAA02AA9 /* JellyfinQuickConnect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F7B501F8C6A0B8818455EAA /* JellyfinQuickConnect.swift */; };
+		E60CCCE65A1BC1499066A215 /* SessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64CEFA8EA0B1AFE14D9921E7 /* SessionStore.swift */; };
+		EFDE13F08D2296A2A25E26EC /* OfflineOwnershipTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AC7086609380D18DC53C61C /* OfflineOwnershipTests.swift */; };
+		F09D81A4E7E9F67A4C7176D7 /* BugReportReceiver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D42DE369BBD9302984EA483 /* BugReportReceiver.swift */; };
+		F24822B0E635201D5AE523DF /* LibrarySort.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF9713A193DCBCBE1EDC9D68 /* LibrarySort.swift */; };
+		F37719469DBDA36833DCD2E7 /* OfflineRefreshScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD8DA5023A2CFB2973113F3 /* OfflineRefreshScheduler.swift */; };
+		F84DE176918F9684FA091364 /* AccountIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 374E8DE8CCAE7E715C12A6A1 /* AccountIdentity.swift */; };
+		F9C00C1489B4516A75F651E5 /* BackgroundDownloadSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEBCBCA47AB131EDF6B9FACA /* BackgroundDownloadSession.swift */; };
+		FEEC12B83B8866167CF83F6E /* CombinedLibraryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF9F1963C50D85151CF22CA9 /* CombinedLibraryTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1B41D50ED471EAA48451D301 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E96EF2D773B513411524AC92 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A6C7F886339F3FB4A4A4E78E;
+			remoteInfo = Tentacle;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		05D68675BAFB618163A21504 /* PlaylistPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistPicker.swift; sourceTree = "<group>"; };
+		06849904700D8803476FE6C0 /* VolumeNormalization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VolumeNormalization.swift; sourceTree = "<group>"; };
+		0A567925EC8FF89F9144C063 /* PlaylistTrackSort.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistTrackSort.swift; sourceTree = "<group>"; };
+		0C581575C89D96BDEF32EE34 /* PlaybackOrder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackOrder.swift; sourceTree = "<group>"; };
+		0D475A2BB47D55168C43806D /* JellyfinClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JellyfinClient.swift; sourceTree = "<group>"; };
+		0F3B9AD403221062D31EFCC9 /* CarPlayArtworkStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlayArtworkStore.swift; sourceTree = "<group>"; };
+		1067097A965C616419357885 /* ArtistIdentityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtistIdentityTests.swift; sourceTree = "<group>"; };
+		13DAA9BDF5266587F22E0C0E /* LibrarySortTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibrarySortTests.swift; sourceTree = "<group>"; };
+		1E678021E81D030965E18616 /* OfflineCollectionControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineCollectionControls.swift; sourceTree = "<group>"; };
+		1FD92E9DD4553EC144333E03 /* VolumeNormalizationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VolumeNormalizationTests.swift; sourceTree = "<group>"; };
+		209BA0BB087CBDBEC9C1A62D /* SyncRegressionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncRegressionTests.swift; sourceTree = "<group>"; };
+		21BC7E2B798B99957D74024F /* Tentacle.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Tentacle.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		29274EABF68F78D6E3422BF5 /* AutomaticDownloadSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutomaticDownloadSync.swift; sourceTree = "<group>"; };
+		2DA750A22C9F2A6B65372A63 /* OfflinePlaybackTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflinePlaybackTests.swift; sourceTree = "<group>"; };
+		2F7B501F8C6A0B8818455EAA /* JellyfinQuickConnect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JellyfinQuickConnect.swift; sourceTree = "<group>"; };
+		374E8DE8CCAE7E715C12A6A1 /* AccountIdentity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountIdentity.swift; sourceTree = "<group>"; };
+		4779B3120A7E6571E57FD08D /* PlaylistTrackSortTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistTrackSortTests.swift; sourceTree = "<group>"; };
+		481F294C582030845D2603B3 /* BugReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BugReportView.swift; sourceTree = "<group>"; };
+		4AD8DA5023A2CFB2973113F3 /* OfflineRefreshScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineRefreshScheduler.swift; sourceTree = "<group>"; };
+		4D42DE369BBD9302984EA483 /* BugReportReceiver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BugReportReceiver.swift; sourceTree = "<group>"; };
+		54B084450A0BDB166DE50602 /* CarPlayArtworkTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlayArtworkTests.swift; sourceTree = "<group>"; };
+		56142EEA4E0C894172E779A0 /* OfflineBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineBanner.swift; sourceTree = "<group>"; };
+		5C678FA24186488C70500DB9 /* TentacleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TentacleApp.swift; sourceTree = "<group>"; };
+		5FC12E5060B202ADFF9FEE87 /* PlaybackOrderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackOrderTests.swift; sourceTree = "<group>"; };
+		64CEFA8EA0B1AFE14D9921E7 /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStore.swift; sourceTree = "<group>"; };
+		66C5A8D728F1007B38ACE575 /* PlaylistShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistShortcuts.swift; sourceTree = "<group>"; };
+		692775B4B2CA9C228DA00909 /* InstantMixTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstantMixTests.swift; sourceTree = "<group>"; };
+		7111B2A50CF0A85AFC0FD0EE /* BugReportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BugReportTests.swift; sourceTree = "<group>"; };
+		7437D5A6A7C72C57B5A48B8D /* DownloadProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadProgressView.swift; sourceTree = "<group>"; };
+		754262B1A91A6ED1176988DB /* CarPlayMixControlsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlayMixControlsTests.swift; sourceTree = "<group>"; };
+		776BBD01C61A004BE0F90CBA /* PlaylistShortcutsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistShortcutsTests.swift; sourceTree = "<group>"; };
+		7955DE23A36E96D2BBE2CDCF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7A9D69EB5BB8D58AEC22A9DB /* QuickConnectTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickConnectTests.swift; sourceTree = "<group>"; };
+		85DE6F481CCCF28B215AED52 /* TentacleTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TentacleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8AC7086609380D18DC53C61C /* OfflineOwnershipTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineOwnershipTests.swift; sourceTree = "<group>"; };
+		8B81817867E26CAC016D94BD /* AutomaticDownloadSyncTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutomaticDownloadSyncTests.swift; sourceTree = "<group>"; };
+		9669E33198E008E13253E5B0 /* CarPlayMixControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlayMixControls.swift; sourceTree = "<group>"; };
+		97D713394E2407EAB3F3022A /* CombinedLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CombinedLibrary.swift; sourceTree = "<group>"; };
+		9F87A60D95AE1DE5AA235EE9 /* LegacyDownloadRetirementTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegacyDownloadRetirementTests.swift; sourceTree = "<group>"; };
+		A19C4656FA93648D755749A6 /* JellyfinClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JellyfinClientTests.swift; sourceTree = "<group>"; };
+		A55C500926817B658954A51B /* RetiredWatchCleanup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetiredWatchCleanup.swift; sourceTree = "<group>"; };
+		B0A3255C247C34441FE9CB1F /* ChildFriendlyPolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChildFriendlyPolicyTests.swift; sourceTree = "<group>"; };
+		B7EC2B2AB08B33015B82A15B /* QuickConnectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickConnectView.swift; sourceTree = "<group>"; };
+		BA65219EFF40B157B8ADDCD0 /* PlaylistPlaybackPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaylistPlaybackPreferences.swift; sourceTree = "<group>"; };
+		BB6D86A6E96B596A853C7856 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		BF9F1963C50D85151CF22CA9 /* CombinedLibraryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CombinedLibraryTests.swift; sourceTree = "<group>"; };
+		C045B02653E9BE609843DEC8 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		C065D905473A88189CB9E5DA /* BackgroundDownloadTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundDownloadTests.swift; sourceTree = "<group>"; };
+		C3FF9DF3F504163E3960024D /* AudioOutputPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioOutputPicker.swift; sourceTree = "<group>"; };
+		C86B88FD6494AAC12209C1CD /* DownloadStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadStore.swift; sourceTree = "<group>"; };
+		CE1947C1FFD214DB75B71421 /* ConnectionStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionStatus.swift; sourceTree = "<group>"; };
+		CEBCBCA47AB131EDF6B9FACA /* BackgroundDownloadSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundDownloadSession.swift; sourceTree = "<group>"; };
+		D2688528BD5192C28BC2802B /* InstantMix.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstantMix.swift; sourceTree = "<group>"; };
+		DB4AB37F4DF5FD6944B6D8D8 /* MusicPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicPlayer.swift; sourceTree = "<group>"; };
+		EA31D7B94A049CA3F5E8E047 /* ChildFriendlyPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChildFriendlyPolicy.swift; sourceTree = "<group>"; };
+		EA4EB0022F150ECB48308171 /* KeyboardViewportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardViewportTests.swift; sourceTree = "<group>"; };
+		EF1662599D69618F184B08CC /* CarPlayLoadingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlayLoadingTests.swift; sourceTree = "<group>"; };
+		F0E78FF307773D22F7BA3821 /* StartupPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartupPage.swift; sourceTree = "<group>"; };
+		F1786C44CBB8D3F2EEB1667A /* CarPlaySceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPlaySceneDelegate.swift; sourceTree = "<group>"; };
+		F4A68CEEC2BCF8FEDFAE9B70 /* PrivacyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyView.swift; sourceTree = "<group>"; };
+		F63CF5D9A888E03A16C79BBD /* DownloadStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadStoreTests.swift; sourceTree = "<group>"; };
+		FF635F41EE92E003CF48298C /* KeyboardSafeScrolling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardSafeScrolling.swift; sourceTree = "<group>"; };
+		FF9713A193DCBCBE1EDC9D68 /* LibrarySort.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibrarySort.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1D0C6FB5932D0A335565584C /* Tentacle */ = {
+			isa = PBXGroup;
+			children = (
+				7955DE23A36E96D2BBE2CDCF /* Assets.xcassets */,
+				C3FF9DF3F504163E3960024D /* AudioOutputPicker.swift */,
+				29274EABF68F78D6E3422BF5 /* AutomaticDownloadSync.swift */,
+				CEBCBCA47AB131EDF6B9FACA /* BackgroundDownloadSession.swift */,
+				4D42DE369BBD9302984EA483 /* BugReportReceiver.swift */,
+				481F294C582030845D2603B3 /* BugReportView.swift */,
+				0F3B9AD403221062D31EFCC9 /* CarPlayArtworkStore.swift */,
+				9669E33198E008E13253E5B0 /* CarPlayMixControls.swift */,
+				F1786C44CBB8D3F2EEB1667A /* CarPlaySceneDelegate.swift */,
+				97D713394E2407EAB3F3022A /* CombinedLibrary.swift */,
+				CE1947C1FFD214DB75B71421 /* ConnectionStatus.swift */,
+				7437D5A6A7C72C57B5A48B8D /* DownloadProgressView.swift */,
+				C86B88FD6494AAC12209C1CD /* DownloadStore.swift */,
+				D2688528BD5192C28BC2802B /* InstantMix.swift */,
+				0D475A2BB47D55168C43806D /* JellyfinClient.swift */,
+				2F7B501F8C6A0B8818455EAA /* JellyfinQuickConnect.swift */,
+				FF635F41EE92E003CF48298C /* KeyboardSafeScrolling.swift */,
+				BB6D86A6E96B596A853C7856 /* Models.swift */,
+				DB4AB37F4DF5FD6944B6D8D8 /* MusicPlayer.swift */,
+				56142EEA4E0C894172E779A0 /* OfflineBanner.swift */,
+				1E678021E81D030965E18616 /* OfflineCollectionControls.swift */,
+				4AD8DA5023A2CFB2973113F3 /* OfflineRefreshScheduler.swift */,
+				05D68675BAFB618163A21504 /* PlaylistPicker.swift */,
+				BA65219EFF40B157B8ADDCD0 /* PlaylistPlaybackPreferences.swift */,
+				66C5A8D728F1007B38ACE575 /* PlaylistShortcuts.swift */,
+				0A567925EC8FF89F9144C063 /* PlaylistTrackSort.swift */,
+				C045B02653E9BE609843DEC8 /* PrivacyInfo.xcprivacy */,
+				F4A68CEEC2BCF8FEDFAE9B70 /* PrivacyView.swift */,
+				B7EC2B2AB08B33015B82A15B /* QuickConnectView.swift */,
+				A55C500926817B658954A51B /* RetiredWatchCleanup.swift */,
+				64CEFA8EA0B1AFE14D9921E7 /* SessionStore.swift */,
+				F0E78FF307773D22F7BA3821 /* StartupPage.swift */,
+				5C678FA24186488C70500DB9 /* TentacleApp.swift */,
+				06849904700D8803476FE6C0 /* VolumeNormalization.swift */,
+			);
+			path = Tentacle;
+			sourceTree = "<group>";
+		};
+		43FB6A7A7A309314DBC59E94 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				374E8DE8CCAE7E715C12A6A1 /* AccountIdentity.swift */,
+				EA31D7B94A049CA3F5E8E047 /* ChildFriendlyPolicy.swift */,
+				FF9713A193DCBCBE1EDC9D68 /* LibrarySort.swift */,
+				0C581575C89D96BDEF32EE34 /* PlaybackOrder.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		657C0234CB04575F416F52F2 = {
+			isa = PBXGroup;
+			children = (
+				43FB6A7A7A309314DBC59E94 /* Shared */,
+				1D0C6FB5932D0A335565584C /* Tentacle */,
+				BAA4DE5CA85247993C6D5EC6 /* TentacleTests */,
+				E70C9C9D1F4D7D13CE3C03CE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BAA4DE5CA85247993C6D5EC6 /* TentacleTests */ = {
+			isa = PBXGroup;
+			children = (
+				1067097A965C616419357885 /* ArtistIdentityTests.swift */,
+				8B81817867E26CAC016D94BD /* AutomaticDownloadSyncTests.swift */,
+				C065D905473A88189CB9E5DA /* BackgroundDownloadTests.swift */,
+				7111B2A50CF0A85AFC0FD0EE /* BugReportTests.swift */,
+				54B084450A0BDB166DE50602 /* CarPlayArtworkTests.swift */,
+				EF1662599D69618F184B08CC /* CarPlayLoadingTests.swift */,
+				754262B1A91A6ED1176988DB /* CarPlayMixControlsTests.swift */,
+				B0A3255C247C34441FE9CB1F /* ChildFriendlyPolicyTests.swift */,
+				BF9F1963C50D85151CF22CA9 /* CombinedLibraryTests.swift */,
+				F63CF5D9A888E03A16C79BBD /* DownloadStoreTests.swift */,
+				692775B4B2CA9C228DA00909 /* InstantMixTests.swift */,
+				A19C4656FA93648D755749A6 /* JellyfinClientTests.swift */,
+				EA4EB0022F150ECB48308171 /* KeyboardViewportTests.swift */,
+				9F87A60D95AE1DE5AA235EE9 /* LegacyDownloadRetirementTests.swift */,
+				13DAA9BDF5266587F22E0C0E /* LibrarySortTests.swift */,
+				8AC7086609380D18DC53C61C /* OfflineOwnershipTests.swift */,
+				2DA750A22C9F2A6B65372A63 /* OfflinePlaybackTests.swift */,
+				5FC12E5060B202ADFF9FEE87 /* PlaybackOrderTests.swift */,
+				776BBD01C61A004BE0F90CBA /* PlaylistShortcutsTests.swift */,
+				4779B3120A7E6571E57FD08D /* PlaylistTrackSortTests.swift */,
+				7A9D69EB5BB8D58AEC22A9DB /* QuickConnectTests.swift */,
+				209BA0BB087CBDBEC9C1A62D /* SyncRegressionTests.swift */,
+				1FD92E9DD4553EC144333E03 /* VolumeNormalizationTests.swift */,
+			);
+			path = TentacleTests;
+			sourceTree = "<group>";
+		};
+		E70C9C9D1F4D7D13CE3C03CE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				21BC7E2B798B99957D74024F /* Tentacle.app */,
+				85DE6F481CCCF28B215AED52 /* TentacleTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A6C7F886339F3FB4A4A4E78E /* Tentacle */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CDC7D3A2DBAD6293BA5A102D /* Build configuration list for PBXNativeTarget "Tentacle" */;
+			buildPhases = (
+				8DF60F971230C0BA403823B6 /* Sources */,
+				7A56B8AECBD60909B5A99916 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Tentacle;
+			packageProductDependencies = (
+			);
+			productName = Tentacle;
+			productReference = 21BC7E2B798B99957D74024F /* Tentacle.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DCF3C7A1C791CAE981D75F47 /* TentacleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3E06052F058BB71781BB31A4 /* Build configuration list for PBXNativeTarget "TentacleTests" */;
+			buildPhases = (
+				3C2C1B63C4482F88157AC1CC /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4BF14BE73221C7A2D6819355 /* PBXTargetDependency */,
+			);
+			name = TentacleTests;
+			packageProductDependencies = (
+			);
+			productName = TentacleTests;
+			productReference = 85DE6F481CCCF28B215AED52 /* TentacleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E96EF2D773B513411524AC92 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 1A3D50E149E7269CA72A77E4 /* Build configuration list for PBXProject "Tentacle" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 657C0234CB04575F416F52F2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E70C9C9D1F4D7D13CE3C03CE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A6C7F886339F3FB4A4A4E78E /* Tentacle */,
+				DCF3C7A1C791CAE981D75F47 /* TentacleTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7A56B8AECBD60909B5A99916 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1366251979C97059FB8D6BC0 /* Assets.xcassets in Resources */,
+				DEB0C3807CDA66215585CACE /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3C2C1B63C4482F88157AC1CC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA2AA11AEA92932CF88A1B43 /* ArtistIdentityTests.swift in Sources */,
+				A6C37A7E4753876C445A776A /* AutomaticDownloadSyncTests.swift in Sources */,
+				5927858DA3A075069D778346 /* BackgroundDownloadTests.swift in Sources */,
+				6287883439EE3F66F4156017 /* BugReportTests.swift in Sources */,
+				98F3813595ACFB541A863EE7 /* CarPlayArtworkTests.swift in Sources */,
+				583DD0F41AC8D0452B9D5654 /* CarPlayLoadingTests.swift in Sources */,
+				A126A3191AF32A9C528403CD /* CarPlayMixControlsTests.swift in Sources */,
+				8987BBBD91715E0D9C8D8715 /* ChildFriendlyPolicyTests.swift in Sources */,
+				FEEC12B83B8866167CF83F6E /* CombinedLibraryTests.swift in Sources */,
+				81D644CC7AB86C82E6BD855D /* DownloadStoreTests.swift in Sources */,
+				B59435C91264183B59ADA77C /* InstantMixTests.swift in Sources */,
+				C9298C56D9701503E8611F34 /* JellyfinClientTests.swift in Sources */,
+				45A5838314B636963FBD088C /* KeyboardViewportTests.swift in Sources */,
+				BEA27B03B79C1E8F6C195317 /* LegacyDownloadRetirementTests.swift in Sources */,
+				84EA1C1FD420A316D474EB45 /* LibrarySortTests.swift in Sources */,
+				EFDE13F08D2296A2A25E26EC /* OfflineOwnershipTests.swift in Sources */,
+				D3529D2846F5F83EF13F4237 /* OfflinePlaybackTests.swift in Sources */,
+				3D48351F0E5E9DD7721CC8D9 /* PlaybackOrderTests.swift in Sources */,
+				1DC5D50C874DF9A84940A039 /* PlaylistShortcutsTests.swift in Sources */,
+				02360442874BF09AFA212B75 /* PlaylistTrackSortTests.swift in Sources */,
+				2C5AD11FA32B625711CA254D /* QuickConnectTests.swift in Sources */,
+				65A5C56FC753F793D7193B95 /* SyncRegressionTests.swift in Sources */,
+				135E8E5E2B006017C5105F2A /* VolumeNormalizationTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8DF60F971230C0BA403823B6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F84DE176918F9684FA091364 /* AccountIdentity.swift in Sources */,
+				7CC23670B56A11BF8F512B5B /* AudioOutputPicker.swift in Sources */,
+				92DB30BAC2C309088F6BAE70 /* AutomaticDownloadSync.swift in Sources */,
+				F9C00C1489B4516A75F651E5 /* BackgroundDownloadSession.swift in Sources */,
+				F09D81A4E7E9F67A4C7176D7 /* BugReportReceiver.swift in Sources */,
+				2C42DFDD65068C020BD57377 /* BugReportView.swift in Sources */,
+				4D56977536E7317A883E5519 /* CarPlayArtworkStore.swift in Sources */,
+				1C96A540B76667902A191F5D /* CarPlayMixControls.swift in Sources */,
+				23BCE9F105549696A944E783 /* CarPlaySceneDelegate.swift in Sources */,
+				D6D6EFC49712ED4792C02E98 /* ChildFriendlyPolicy.swift in Sources */,
+				0F3270A3208D27FF11623E1C /* CombinedLibrary.swift in Sources */,
+				A4338605129700D7714E06BC /* ConnectionStatus.swift in Sources */,
+				6097B027D191B2B50386C1E7 /* DownloadProgressView.swift in Sources */,
+				42D205D47A7CB95948616CA8 /* DownloadStore.swift in Sources */,
+				6915C65CBCA8C5F4C563FB9A /* InstantMix.swift in Sources */,
+				98C53599A7A8655E8BE85B73 /* JellyfinClient.swift in Sources */,
+				E50C675300CCC7AFDAA02AA9 /* JellyfinQuickConnect.swift in Sources */,
+				53572F923AEC3A708A2E676E /* KeyboardSafeScrolling.swift in Sources */,
+				F24822B0E635201D5AE523DF /* LibrarySort.swift in Sources */,
+				7A2A3DEE17CF54572F7F4A42 /* Models.swift in Sources */,
+				366556BD862229F164D80419 /* MusicPlayer.swift in Sources */,
+				63A0FA8138989C1B5EAE9C85 /* OfflineBanner.swift in Sources */,
+				5C68E5443A2CF8C17E431064 /* OfflineCollectionControls.swift in Sources */,
+				F37719469DBDA36833DCD2E7 /* OfflineRefreshScheduler.swift in Sources */,
+				005EDE1CB23A030BF7DC190C /* PlaybackOrder.swift in Sources */,
+				ABA0E477CD6F05A7E73121C8 /* PlaylistPicker.swift in Sources */,
+				7CDBA21D9D028D81E2C05727 /* PlaylistPlaybackPreferences.swift in Sources */,
+				B46A36530FC43D258466046A /* PlaylistShortcuts.swift in Sources */,
+				0827A83231A4917750E5CA85 /* PlaylistTrackSort.swift in Sources */,
+				0664550A9C7A52227D32E198 /* PrivacyView.swift in Sources */,
+				5D7DB7B202572DFA89AD77AF /* QuickConnectView.swift in Sources */,
+				69BB33FF5FAB2AB396D0DE0A /* RetiredWatchCleanup.swift in Sources */,
+				E60CCCE65A1BC1499066A215 /* SessionStore.swift in Sources */,
+				E45F13A8D07D37CF4075F357 /* StartupPage.swift in Sources */,
+				A8D2657B07CCF141091AB828 /* TentacleApp.swift in Sources */,
+				A624D90553F8DCDD1D10702F /* VolumeNormalization.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4BF14BE73221C7A2D6819355 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A6C7F886339F3FB4A4A4E78E /* Tentacle */;
+			targetProxy = 1B41D50ED471EAA48451D301 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		025F68491E14466F121425EC /* CarPlay */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_DISPLAY_NAME = Squovy;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = Configuration/CarPlay.entitlements;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) CARPLAY";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = CarPlay;
+		};
+		04B33C503D30E55087E80D64 /* CarPlayRelease */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_DISPLAY_NAME = Squovy;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = Configuration/CarPlay.entitlements;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) CARPLAY";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = CarPlayRelease;
+		};
+		09AA2ACB18B89C8564F60C35 /* Dev */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_DISPLAY_NAME = Squovy;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = Configuration/CarPlay.entitlements;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG CARPLAY";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Dev;
+		};
+		153E42D131BC05BFF38BC094 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = tech.swagner.TentacleTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tentacle.app/Tentacle";
+			};
+			name = Debug;
+		};
+		15972F2EFC1A2025A18B2E85 /* CarPlay */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 12;
+				INFOPLIST_FILE = Configuration/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.swagner.tentacle;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = CarPlay;
+		};
+		27483AEFA0D944B0897B1300 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_DISPLAY_NAME = Squovy;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		32D7E12721D62739A2586939 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_DISPLAY_NAME = Squovy;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		4A7851D60BE92D106B6E29F8 /* CarPlay */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = tech.swagner.TentacleTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tentacle.app/Tentacle";
+			};
+			name = CarPlay;
+		};
+		668C14514B8BB280A72EB8DC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 12;
+				INFOPLIST_FILE = Configuration/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.swagner.tentacle;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		7496C0FEB3148880B6D4871E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 12;
+				INFOPLIST_FILE = Configuration/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.swagner.tentacle;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		7C45FC32F830A63A69E23E53 /* Dev */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APP_DISPLAY_NAME = "Squovy Dev";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 12;
+				INFOPLIST_FILE = Configuration/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.swagner.tentacle.dev;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Dev;
+		};
+		80107B8F0D79AEBCF62CB32C /* CarPlayRelease */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = tech.swagner.TentacleTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tentacle.app/Tentacle";
+			};
+			name = CarPlayRelease;
+		};
+		8F038644646FFF90DC8C1FED /* DevRelease */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_DISPLAY_NAME = Squovy;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = Configuration/CarPlay.entitlements;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) CARPLAY";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = DevRelease;
+		};
+		8FE06FE262D8D7EECA286117 /* Dev */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = tech.swagner.TentacleTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tentacle.app/Tentacle";
+			};
+			name = Dev;
+		};
+		9EE322F3A7B8302D2C8B0610 /* CarPlayRelease */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 12;
+				INFOPLIST_FILE = Configuration/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.swagner.tentacle;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = CarPlayRelease;
+		};
+		AEDA9D369D75E49C2E5E4B16 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = tech.swagner.TentacleTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tentacle.app/Tentacle";
+			};
+			name = Release;
+		};
+		F23D527626C8C3CD1C93B91C /* DevRelease */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APP_DISPLAY_NAME = "Squovy Dev";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 12;
+				INFOPLIST_FILE = Configuration/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.swagner.tentacle.dev;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = DevRelease;
+		};
+		F749B5D114460C385D04275D /* DevRelease */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = tech.swagner.TentacleTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tentacle.app/Tentacle";
+			};
+			name = DevRelease;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A3D50E149E7269CA72A77E4 /* Build configuration list for PBXProject "Tentacle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				025F68491E14466F121425EC /* CarPlay */,
+				04B33C503D30E55087E80D64 /* CarPlayRelease */,
+				27483AEFA0D944B0897B1300 /* Debug */,
+				09AA2ACB18B89C8564F60C35 /* Dev */,
+				8F038644646FFF90DC8C1FED /* DevRelease */,
+				32D7E12721D62739A2586939 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = CarPlay;
+		};
+		3E06052F058BB71781BB31A4 /* Build configuration list for PBXNativeTarget "TentacleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A7851D60BE92D106B6E29F8 /* CarPlay */,
+				80107B8F0D79AEBCF62CB32C /* CarPlayRelease */,
+				153E42D131BC05BFF38BC094 /* Debug */,
+				8FE06FE262D8D7EECA286117 /* Dev */,
+				F749B5D114460C385D04275D /* DevRelease */,
+				AEDA9D369D75E49C2E5E4B16 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = CarPlay;
+		};
+		CDC7D3A2DBAD6293BA5A102D /* Build configuration list for PBXNativeTarget "Tentacle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15972F2EFC1A2025A18B2E85 /* CarPlay */,
+				9EE322F3A7B8302D2C8B0610 /* CarPlayRelease */,
+				7496C0FEB3148880B6D4871E /* Debug */,
+				7C45FC32F830A63A69E23E53 /* Dev */,
+				F23D527626C8C3CD1C93B91C /* DevRelease */,
+				668C14514B8BB280A72EB8DC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = CarPlay;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E96EF2D773B513411524AC92 /* Project object */;
+}
